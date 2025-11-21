@@ -1,4 +1,5 @@
 # BIBLIOTECA "REVIEWS" MODIFICADA DA API GOOGLE_PLAY_SCRAPER
+#GOOGLE PLAY
 
 import json
 from time import sleep
@@ -172,4 +173,5 @@ if result:  # Verifica se há resultados antes de criar o DataFrame
     df.insert(loc=5, column='company_id', value='xp trader')
     df.to_csv('./A13.csv', encoding='utf-8-sig', index=False)  # Modificar o path como desejar
 else:
+
     print("Nenhuma review coletada para salvar.")
